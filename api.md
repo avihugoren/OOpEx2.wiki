@@ -41,6 +41,7 @@ We take a node from the graph and send it to the BFS with true value meaning tha
 Go through all the vertices and check that all their tAG values ​​are 0 and not -1 meaning there is a way from this node to them, then send the node again to BFS with false value to look at all edges upside down, we will go over the nodes again and if the tag value in each node is 0 So the graph is connected Because there is a path from this node to all the othe nodes anf from all the other nodes to him.
 -shortestPathDist-this function get src and dest and returns the length of the shortest path between them.the function uses Dijkstra algorithm which returns HashMap of NodeAlgo that each one of the NodeAlgo has the weight of the short path from src to him so we will run the algorithm on srcand return the value of the weight that is in dest if there is no path return -1.
 -shortestPath-get src and dest and returns the shortest path between them-as an ordered List of nodes if ther is no path return null.This function also uses Dijkstra algorithm.she sends src to the algorithm and receives a list of all the NodeAlgo,each NodeAlgo save the key of his parent that is the node that is in before of him in the shortest path and thus this path can be reconstructed.
+(More about BFS and Dijkstra can be read in the page called algorithms we used)
 The last 2 functions use the following 3 class-NodeJaso,EdgeJason and GraphJason 
 -sava-Saves this weighted directed graph to the given file name - in JSON format.
 -lode-load a graph to this graph algorithm.
