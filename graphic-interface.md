@@ -13,3 +13,12 @@ and also the functions paintComponent which includes within it call to the funct
 drawAgents and drawGraph that call to help functions drawEdge and drawNode
 
 5.panelTimer:class the creat a panel.this panel contain the  time left until the end of the game.Use this class while creating the game board
+
+
+
+![](https://github.com/avihugoren/OOpEx2/blob/master/wiki_images/open.PNG)
+
+
+![](https://github.com/avihugoren/OOpEx2/blob/master/wiki_images/game.PNG)
+The game board-on the left the timer and on the right the agent values.
+The orange Pokemon is a Pokemon that is eaten from a large node key  to a small one and the green one is from a small node key to a large one.
