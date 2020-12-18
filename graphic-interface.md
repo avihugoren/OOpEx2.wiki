@@ -12,4 +12,4 @@ To do this we used several classes:
 and also the functions paintComponent which includes within it call to the functions-drawBackgrounds that add the imges to the panel,drawPokemons
 drawAgents and drawGraph that call to help functions drawEdge and drawNode
 
-5.psnelTimer:class the creat a panel.this panel contain the  time left until the end of the game.Use this class while creating the game board
+5.panelTimer:class the creat a panel.this panel contain the  time left until the end of the game.Use this class while creating the game board
