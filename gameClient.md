@@ -23,3 +23,15 @@ nextNode-Checks each agent which Pokemon to go by the value of the Pokemon,his d
 MoveAgent-Moves the Pokemon by call to move function and checks that each agent has a Pokemon (If another agent took him the Pokemon because he's closer)
   
 5.Ex2-In this class is the main that runs the game .he check if a OD and number of leel has been received in  the CMD,if not the start window opend.
+
+6.Point3D-the class represents the origin point:[0,0,0].The fields of this class are x,y,z.
+The functions of this class are get x,y,z,distance,equals and toString.
+
+7.Range-each Range have _min,_max.
+The functions of this class are isEmty(if the range is empty),get_max,get_length,set_Max,get_min,set_min,getPortion and fromPortion
+
+8.Range2D-his class represents a 2D Range, composed from two 1D Ranges.
+The functions of this class are getPortion and fromPortion.
+
+9.Range2Range-This class represents a simple world 2 frame conversion (both ways).
+The functions of this class are world2frame and getFrame.
