@@ -14,12 +14,12 @@ The functions of this class are getDist  that return the distance from the close
 
 4.MyClient-the fields of this class are _win(MyFrame),_ar(Arena),gameTime,id and scenario_num.
 in this class we hava the following functions-
-> setId-Updates the ID to the number that received 
->  setScenario_num-set the number of the level
-> init-This function creates the graph from the Jason that received from the server, places the agents next to the high value Pokemons and also creates 
+setId-Updates the ID to the number that received 
+setScenario_num-set the number of the level
+init-This function creates the graph from the Jason that received from the server, places the agents next to the high value Pokemons and also creates 
   the GUI.
-> run-call to the function init and then start the game.As long as the game is running this function calls the moveAgants function.
-> nextNode-Checks each agent which Pokemon to go by the value of the Pokemon,his distance and the agent's speed.
-> MoveAgent-Moves the Pokemon by call to move function and checks that each agent has a Pokemon (If another agent took him the Pokemon because he's closer)
+run-call to the function init and then start the game.As long as the game is running this function calls the moveAgants function.
+nextNode-Checks each agent which Pokemon to go by the value of the Pokemon,his distance and the agent's speed.
+MoveAgent-Moves the Pokemon by call to move function and checks that each agent has a Pokemon (If another agent took him the Pokemon because he's closer)
   
 5.Ex2-In this class is the main that runs the game .he check if a OD and number of leel has been received in  the CMD,if not the start window opend.
