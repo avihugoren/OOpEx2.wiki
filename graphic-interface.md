@@ -8,7 +8,7 @@ To do this we used several classes:
 
 3.MyFrame-this class is to creat a frame to the game board,she have field of MyPanel.
  
-4.MyPanel-In this class all the drawing of the game window is done.It has the functions  updateFrame thar ????????
+4.MyPanel-In this class all the drawing of the game window is done.It has the functions  updateFrame that 
 and also the functions paintComponent which includes within it call to the functions-drawBackgrounds that add the imges to the panel,drawPokemons
 drawAgents and drawGraph that call to help functions drawEdge and drawNode
 
